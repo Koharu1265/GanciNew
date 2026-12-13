@@ -1,0 +1,5 @@
+- [x] Add a storefront cart with quantity controls, remove, and order total.
+- [x] Add a checkout form for customer name/address, GoPay, OVO, ShopeePay, GoSend, JNE, and J&T.
+- [x] Generate a validated WhatsApp checkout message and verify the full flow.
+- [x] Replace the contact section with a Kunci Studio brand identity section.
+- [x] Display the customer reviews provided by the owner and keep the WhatsApp review invitation.
